@@ -1,9 +1,10 @@
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
 
 # 💫 About Me:
-**Previously:** City of Markham, Checklick, Crozier<br>
-**Currently:** SDE @ Marketing Kitchen, Research @ MiON Forest, Web Dev and Controls Lead @ Waturbine, Engineering @ GrassrootsKW<br>
-**Building:**  Robots and Filesystems for Agents<br>
+**Previously:** SDE @ Marketing Kitchen, City of Markham, Checklick, Crozier<br>
+**Currently:** Research @ MiON Forest, Web Dev and Controls Lead @ Waturbine, Engineering @ GrassrootsKW<br>
+**Incoming:** Systems Engineer Intern @ Ford<br>
+**Building:**  Robots<br>
 
 
 ## 🌐 Socials:
